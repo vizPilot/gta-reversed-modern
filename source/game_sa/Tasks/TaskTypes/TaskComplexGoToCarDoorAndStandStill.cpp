@@ -140,7 +140,7 @@ CTask* CTaskComplexGoToCarDoorAndStandStill::CreateFirstSubTask(CPed* ped) {
         }
 
         if (m_TargetSeat != 0 && !m_bIsDriver) {
-            if (const auto psgrAtDoor = m_Vehicle->GetPassengers()[CCarEnterExit::ComputePassengerIndexFromCarDoor(m_Vehicle, m_TargetSeat)]) {
+            if (const auto psgrAtDoor = CCarEnterExit::GetPassengerAtCarDoor(m_Vehicle, m_TargetSeat)) {
                 if (psgrAtDoor->bThisPedIsATargetPriority) {
                     return TASK_SIMPLE_STAND_STILL;
                 }
@@ -246,11 +246,11 @@ void CTaskComplexGoToCarDoorAndStandStill::ComputeRouteToDoor(const CPed& ped) {
 
     const CVector pedPos = ped.GetPosition();
 
-    CVector vehBBPlanes[4];
-    float   vehBBPlanesDot[4];
-    CPedGeometryAnalyser::ComputeEntityBoundingBoxPlanesUncachedAll(pedPos.z, *m_Vehicle, &vehBBPlanes, vehBBPlanesDot);
-    const auto CalculatePositionOnPlane = [&](CVector pos, int32 side) {
-        return pos - pos.ProjectOnToNormal(vehBBPlanes[side], vehBBPlanesDot[side]);
+    std::array<CVector, 4> vehBBPlaneNormals{};
+    std::array<float, 4>   vehBBplaneDs{};
+    CPedGeometryAnalyser::ComputeEntityBoundingBoxPlanes(pedPos.z, *m_Vehicle, vehBBPlaneNormals, vehBBplaneDs);
+    const auto CalculatePositionOnPlane = [&](CVector pos, eDirection dir) {
+        return pos - pos.ProjectOnToNormal(vehBBPlaneNormals[+dir], vehBBplaneDs[+dir]);
     };
 
     const auto pedPosOnBBPlane  = CalculatePositionOnPlane(pedPos, CPedGeometryAnalyser::ComputeEntityHitSide(pedPos, *m_Vehicle));

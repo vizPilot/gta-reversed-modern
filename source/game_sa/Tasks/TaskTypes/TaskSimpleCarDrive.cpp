@@ -12,15 +12,15 @@ void CTaskSimpleCarDrive::InjectHooks() {
 
     RH_ScopedInstall(TriggerIK, 0x63C500);
     RH_ScopedInstall(UpdateBopping, 0x63C900);
-    RH_ScopedInstall(StartBopping, 0x642760, { .reversed = false });
-    RH_ScopedInstall(ProcessHeadBopping, 0x6428C0, { .reversed = false });
-    RH_ScopedInstall(ProcessArmBopping, 0x642AE0, { .reversed = false });
+    RH_ScopedInstall(StartBopping, 0x642760, { .Reversed = false });
+    RH_ScopedInstall(ProcessHeadBopping, 0x6428C0, { .Reversed = false });
+    RH_ScopedInstall(ProcessArmBopping, 0x642AE0, { .Reversed = false });
     RH_ScopedInstall(ProcessBopping, 0x642E70);
     RH_ScopedVMTInstall(Clone, 0x63DC20);
     RH_ScopedVMTInstall(GetTaskType, 0x63C450);
-    RH_ScopedVMTInstall(MakeAbortable, 0x63C670, { .reversed = false });
-    RH_ScopedVMTInstall(ProcessPed, 0x644470, { .reversed = false });
-    RH_ScopedVMTInstall(SetPedPosition, 0x63C770, { .reversed = false });
+    RH_ScopedVMTInstall(MakeAbortable, 0x63C670, { .Reversed = false });
+    RH_ScopedVMTInstall(ProcessPed, 0x644470, { .Reversed = false });
+    RH_ScopedVMTInstall(SetPedPosition, 0x63C770, { .Reversed = false });
 }
 
 // 0x63C340
@@ -40,7 +40,7 @@ CTaskSimpleCarDrive::CTaskSimpleCarDrive(CVehicle* vehicle, CTaskUtilityLineUpPe
     CEntity::SafeRegisterRef(m_pVehicle);
 
     if (utilityTask) {
-        m_pTaskUtilityLineUpPedWithCar = new CTaskUtilityLineUpPedWithCar(CVector{}, 0, utilityTask->m_nDoorOpenPosType, utilityTask->m_nDoorIdx);
+        m_pTaskUtilityLineUpPedWithCar = new CTaskUtilityLineUpPedWithCar(CVector{}, 0, utilityTask->GetDoorOpenPosType(), utilityTask->GetTargetDoor());
     }
 
     m_fHeadBoppingFactor = 0.0f;

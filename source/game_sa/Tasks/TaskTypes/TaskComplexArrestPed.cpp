@@ -22,10 +22,10 @@ void CTaskComplexArrestPed::InjectHooks() {
     RH_ScopedInstall(Constructor, 0x68B990);
     RH_ScopedInstall(Destructor, 0x68BA00);
     RH_ScopedVMTInstall(MakeAbortable, 0x68BA60);
-    RH_ScopedVMTInstall(CreateNextSubTask, 0x690220, { .reversed = false });
+    RH_ScopedVMTInstall(CreateNextSubTask, 0x690220, { .Reversed = false });
     RH_ScopedVMTInstall(CreateFirstSubTask, 0x6907A0);
-    RH_ScopedVMTInstall(ControlSubTask, 0x68D350, { .reversed = false });
-    RH_ScopedInstall(CreateSubTask, 0x68CF80, { .reversed = false });
+    RH_ScopedVMTInstall(ControlSubTask, 0x68D350, { .Reversed = false });
+    RH_ScopedInstall(CreateSubTask, 0x68CF80, { .Reversed = false });
 }
 
 // 0x68B990
@@ -278,7 +278,7 @@ CTask* CTaskComplexArrestPed::CreateSubTask(eTaskType taskType, CPed* ped) {
         return new CTaskSimpleArrestPed(m_PedToArrest);
 
     case TASK_COMPLEX_KILL_PED_ON_FOOT:
-        return new CTaskComplexKillPedOnFoot(m_PedToArrest, -1, 0, 0, 0, 1);
+        return new CTaskComplexKillPedOnFoot(m_PedToArrest);
 
     case TASK_COMPLEX_DESTROY_CAR:
         return new CTaskComplexDestroyCar(m_PedToArrest->m_pVehicle, 0, 0, 0);

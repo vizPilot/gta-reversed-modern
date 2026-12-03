@@ -42,6 +42,7 @@ CTaskComplexShuffleSeats::~CTaskComplexShuffleSeats() {
 CTask* CTaskComplexShuffleSeats::CreateSubTask(eTaskType taskType, CPed* ped) {
     switch (taskType) {
     case TASK_SIMPLE_CAR_SET_PED_IN_AS_DRIVER:
+        m_Veh->RemovePassenger(ped);
         return new CTaskSimpleCarSetPedInAsDriver{m_Veh, m_TaskUtilityLineUpPedWithCar};
     case TASK_SIMPLE_CAR_SHUFFLE:
         return new CTaskSimpleCarShuffle{ m_Veh, m_OriginDoor, m_TaskUtilityLineUpPedWithCar };
@@ -135,7 +136,7 @@ CTask* CTaskComplexShuffleSeats::CreateNextSubTask(CPed* ped) {
                     return TASK_SIMPLE_CAR_SET_PED_IN_AS_DRIVER;
                 }
             } else {
-                if (!m_Veh->m_apPassengers[CCarEnterExit::ComputePassengerIndexFromCarDoor(m_Veh, m_TargetDoor)]) {
+                if (!CCarEnterExit::GetPassengerAtCarDoor(m_Veh, m_TargetDoor)) {
                     return TASK_SIMPLE_CAR_SET_PED_IN_AS_PASSENGER;
                 }
             }

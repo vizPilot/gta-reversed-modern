@@ -99,9 +99,8 @@ void CTaskSimpleCarSlowDragPedOut::StartAnim(const CPed* ped) {
 CPed* CTaskSimpleCarSlowDragPedOut::GetJackedPed() const {
     if (m_TargetDoor == TARGET_DOOR_DRIVER) {
         return m_Vehicle->m_pDriver;
-    } else {
-        return m_Vehicle->m_apPassengers[CCarEnterExit::ComputePassengerIndexFromCarDoor(m_Vehicle, (int32)m_TargetDoor)];
     }
+    return CCarEnterExit::GetPassengerAtCarDoor(m_Vehicle, (int32)m_TargetDoor);
 }
 
 // 0x64BFB0
@@ -149,15 +148,15 @@ bool CTaskSimpleCarSlowDragPedOut::ProcessPed(CPed* ped) {
         // Make peds say something
         if (m_Vehicle) { // Redundant check, maybe inlined?
             if (const auto jackedPed = GetJackedPed()) {
-                const auto DoTalk = [this](auto ped1, auto ped2) {
-                    if (!SayJacked(ped1, m_Vehicle)) {
-                        SayJacking(ped2, ped1, m_Vehicle);
-                    }
-                };
+                // Randomly pick which of the two says something first
                 if (CGeneral::GetRandomNumber() % 1024 <= 512) {
-                    DoTalk(jackedPed, ped);
+                    if (!SayJacked(jackedPed, m_Vehicle)) {
+                        SayJacking(ped, jackedPed, m_Vehicle);
+                    }
                 } else {
-                    DoTalk(ped, jackedPed);
+                    if (!SayJacking(ped, jackedPed, m_Vehicle)) {
+                        SayJacked(jackedPed, m_Vehicle);
+                    }
                 }
             }
         }

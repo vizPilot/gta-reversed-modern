@@ -447,8 +447,7 @@ void CBoat::FillBoatList() {
     apFrameWakeGeneratingBoats.fill(nullptr);
 
     const auto& vecCamPos = TheCamera.GetPosition();
-    auto vecCamDir = TheCamera.m_mCameraMatrix.GetForward();
-    vecCamDir.Normalise();
+    const auto vecCamDir = TheCamera.m_mCameraMatrix.GetForward().Normalized();
 
     auto iCurBoat = 0u;
     for (auto& vehicle : GetVehiclePool()->GetAllValid()) {
@@ -672,9 +671,9 @@ void CBoat::ProcessControl() {
 
     if (m_nModelIndex == MODEL_SKIMMER
         && (m_EngineSpeed > CPlane::PLANE_MIN_PROP_SPEED || m_vecMoveSpeed.SquaredMagnitude() > CPlane::PLANE_MIN_PROP_SPEED)) {
-        FlyingControl(FLIGHT_MODEL_PLANE, -10000.0f, -10000.0f, -10000.0f, -10000.0f);
+        FlyingControl(FLIGHTMODEL_PLANE, -10000.0f, -10000.0f, -10000.0f, -10000.0f);
     } else if (CCheat::IsActive(CHEAT_BOATS_FLY)) {
-        FlyingControl(FLIGHT_MODEL_BOAT, -10000.0f, -10000.0f, -10000.0f, -10000.0f);
+        FlyingControl(FLIGHTMODEL_PLANE_GLIDER, -10000.0f, -10000.0f, -10000.0f, -10000.0f);
     }
 
     if (m_nBoatFlags.bLockedToXY) {
@@ -816,7 +815,7 @@ inline void CBoat::ProcessBoatNodeRendering(eBoatNodes eNode, float fRotation, R
     }
 
     SetComponentRotation(frame, AXIS_Y, fRotation, true);
-    RpAtomic* atomic;
+    RpAtomic* atomic = nullptr;
     RwFrameForAllObjects(frame, GetCurrentAtomicObjectCB, &atomic);
     if (atomic) {
         CVehicle::SetComponentAtomicAlpha(atomic, ucAlpha);
@@ -1077,11 +1076,7 @@ void CBoat::BlowUpCar(CEntity* culprit, bool inACutscene) {
 
     obj->m_vecTurnSpeed.Set(0.5F, m_vecTurnSpeed.y * 2.0F, m_vecTurnSpeed.z * 2.0F);
 
-    auto vecOffset = obj->GetPosition() - vecPos;
-    vecOffset.Normalise();
-    if (GetUp().z > 0.0F) {
-        vecOffset += GetUp();
-    }
+    const auto vecOffset = (obj->GetPosition() - vecPos).Normalized() + (GetUp().z > 0.0F ? GetUp() : CVector{});
 
     auto vecObjPos = obj->GetPosition() + vecOffset;
     obj->SetPosn(vecObjPos);

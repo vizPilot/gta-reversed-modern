@@ -119,7 +119,7 @@ tPedSpeechSlotID CAEPedSpeechAudioEntity::CanWePlayScriptedSpeech() {
 }
 
 // 0x4E4AE0
-float CAEPedSpeechAudioEntity::GetSpeechContextVolumeOffset(eGlobalSpeechContextS16 gctx) {
+float __stdcall CAEPedSpeechAudioEntity::GetSpeechContextVolumeOffset(eGlobalSpeechContextS16 gctx) {
     const auto CalculateStrainVolumeOffset = [](float base) {
         const auto t = std::clamp(CStats::GetStatValue(STAT_FAT) - CStats::GetStatValue(STAT_MUSCLE), -1.f, 1.f);
         return (t + 1.f) * 0.5f * base + base;
@@ -645,7 +645,7 @@ bool __stdcall CAEPedSpeechAudioEntity::IsGlobalContextImportantForInterupting(e
 }
 
 // 0x4E46F0 - unused
-bool CAEPedSpeechAudioEntity::IsGlobalContextUberImportant(int16 gCtx) {
+bool __stdcall CAEPedSpeechAudioEntity::IsGlobalContextUberImportant(int16 gCtx) {
     return false;
 }
 
@@ -1169,7 +1169,7 @@ tPedSpeechSlotID CAEPedSpeechAudioEntity::GetFreeSpeechSlot() {
 }
 
 // 0x4E4470
-eSpecificSpeechContext CAEPedSpeechAudioEntity::GetSpecificSpeechContext(eGlobalSpeechContext gCtx, eAudioPedType pedAudioType) {
+eSpecificSpeechContext __stdcall CAEPedSpeechAudioEntity::GetSpecificSpeechContext(eGlobalSpeechContext gCtx, eAudioPedType pedAudioType) {
     // Omitted useless `if`s
     // NOTE: Original code allowed `PED_TYPE_SPC` as a valid ped type too... but that (technically) caused an out-of-bounds read...
     //       We won't assert on that, because there are bounds check for the array (as we use std::array)
@@ -1264,6 +1264,8 @@ int16 CAEPedSpeechAudioEntity::I_AddSayEvent(CVector pos, eAudioEvents audioEven
         if (gCtx < CTX_GLOBAL_POLICE_BOAT || gCtx > CTX_GLOBAL_POLICE_OVERBOARD) { // 0x4E6176
             return -1;
         }
+        m_PedAudioType = PED_TYPE_GFD; // 0x4E618A
+        m_VoiceID      = VOICE_GFD_POL_ANN;
     } else { // 0x4E6638
         const auto IsContextImportant = [](eGlobalSpeechContext c) {
             return IsGlobalContextPain(c) || IsGlobalContextImportantForInterupting(c);
@@ -1358,7 +1360,7 @@ int16 CAEPedSpeechAudioEntity::I_AddSayEvent<true>(CVector pos, eAudioEvents aud
 
 // 0x4E3520 / 0x4E4D10
 template<bool IsPedless>
-void CAEPedSpeechAudioEntity::I_UpdateParameters(CAESound* sound, int16 playTime) {
+void CAEPedSpeechAudioEntity::I_UpdateParameters(CAESound* sound, int16 playTime, CEntity* attachedTo) {
     auto* const ped = IsPedless ? nullptr : m_Entity->AsPed();
     auto* const speech = GetCurrentSpeech();
     if (playTime == -1) { // Sound has finished?
@@ -1397,8 +1399,8 @@ void CAEPedSpeechAudioEntity::I_UpdateParameters(CAESound* sound, int16 playTime
     } else { // Update sound
         speech->Status = CAEPedSpeechSlot::eStatus::PLAYING;
         if constexpr (IsPedless) {
-            if (!m_IsFrontend || sound->m_Event == AE_SPEECH_PED) {
-                sound->SetPosition(m_Entity->GetPosition());
+            if (!m_IsFrontend && sound->m_Event == AE_SPEECH_PED && attachedTo) { // 0x4E4DA4
+                sound->SetPosition(attachedTo->GetPosition());
             }
         } else {
             if (ped->bIsTalking && ped->m_nBodypartToRemove == PED_NODE_HEAD) {
@@ -1411,7 +1413,7 @@ void CAEPedSpeechAudioEntity::I_UpdateParameters(CAESound* sound, int16 playTime
 }
 
 template
-void CAEPedSpeechAudioEntity::I_UpdateParameters<true>(CAESound* sound, int16 playTime);
+void CAEPedSpeechAudioEntity::I_UpdateParameters<true>(CAESound* sound, int16 playTime, CEntity* attachedTo);
 
 // 0x4E5CD0 / 0x4E6380
 template<bool IsPedless>

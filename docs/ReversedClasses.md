@@ -1,727 +1,830 @@
-# Reversed Classes progress
-This file is updated automatically every time the hooks.csv file is updated (which happens every time there are changes to hooks made by a commit), and shows the current progress of reversed classes in the project.
+# Reimplementation progress (*): 94%
+This file is updated automatically every time the `hooks.json` file is updated (which happens every time there are changes to hooks made by a commit), and shows the current progress of reversed categories in the project.
 
-Last update was at Sep 08, 2026 at 11:43:31 UTC triggered by [4c5619750e9b9afc2308c114845269e1989637ac](https://github.com/gta-reversed/gta-reversed/commit/4c5619750e9b9afc2308c114845269e1989637ac) 
+Last update was at Nov 29, 2026 at 22:36:17 UTC
+(Triggered by commit [a6a49c29](https://github.com/gta-reversed/gta-reversed/commit/a6a49c293d42e2b264ee9f02d56cfc6893a39b4c))
 
-## Disclaimer
-The percentages and the number of classes shown here may not be completely accurate, because not all classes and functions are documented yet.
-## Stats (8014 functions, 701 classes)
+## (*) Disclaimers
+**The progress** is based on the number of functions we have documented and reimplemented, so it might not completely reflect the actual progress, it's meant to be a rough estimate.
 
-#### Completely reversed classes (583/701) [83%]
+**The percentages and the number of categories** shown here may not be completely accurate, because not all categories and functions are documented yet.
+
+## Stats (8398 out of 8949 functions done in 797 categories)
+
+#### Completely reversed categories (715/797) [90%]
 
 <details>
-<summary>See list of classes</summary>- cTransmission (4)<br />
-- cHandlingDataMgr (11)<br />
-- cBuoyancy (9)<br />
-- WaterCreature_c (3)<br />
-- WaterCreatureManager_c (7)<br />
-- VideoMode (4)<br />
-- SurfaceInfos_c (47)<br />
-- Securom (2)<br />
-- RwHelper (24)<br />
-- Rs (27)<br />
-- RenderBuffer (4)<br />
-- ModelIndices (2)<br />
-- IKChain_c (20)<br />
-- IKChainManager_c (17)<br />
-- CdStream (9)<br />
-- CWorld (94)<br />
-- CWindModifiers (2)<br />
-- CWeaponInfo (10)<br />
-- CWaterCannons (4)<br />
-- CWaterCannon (5)<br />
-- CWanted (33)<br />
-- CVisibilityPlugins (84)<br />
-- CVehicleRecording (29)<br />
-- CVehicleAnimGroupData (5)<br />
-- CVehicleAnimGroup (5)<br />
-- CUserDisplay (2)<br />
-- CUpsideDownCarCheck (5)<br />
-- CTxdStore (26)<br />
-- CTrafficLights (12)<br />
-- CTimer (13)<br />
-- CTimeCycle (20)<br />
-- CTheZones (21)<br />
-- CTheCarGenerators (7)<br />
-- CTagManager (19)<br />
-- CStuntJumpManager (7)<br />
-- CStuckCarCheck (8)<br />
-- CStreamingInfo (7)<br />
-- CStreaming (94)<br />
-- CStencilShadowObject (3)<br />
-- CStats (32)<br />
-- CSprite2d (33)<br />
-- CSpecialPlateHandler (4)<br />
-- CSpecialFX (7)<br />
-- CSkidmarks (7)<br />
-- CSimpleVariablesSaveStructure (2)<br />
-- CShotInfo (5)<br />
-- CShopping (30)<br />
-- CShinyTexts (4)<br />
-- CSetPieces (5)<br />
-- CSetPiece (3)<br />
-- CRestart (11)<br />
-- CReplay (47)<br />
-- CRenderer (33)<br />
-- CRegisteredMotionBlurStreak (2)<br />
-- CRegisteredCorona (1)<br />
-- CReferences (4)<br />
-- CRadar (63)<br />
-- CPlayerPedData (5)<br />
-- CPlaneTrails (4)<br />
-- CPlaneTrail (3)<br />
-- CPlaceName (2)<br />
-- CPickup (12)<br />
-- CPedType (13)<br />
-- CPedTaskPair (1)<br />
-- CPedStats (4)<br />
-- CPedPlacement (3)<br />
-- CPedIntelligence (52)<br />
-- CPedIK (9)<br />
-- CPedGroups (2)<br />
-- CPedGroupMembership (18)<br />
-- CPedGroupIntelligence (26)<br />
-- CPedClothesDesc (7)<br />
-- CPedAttractorManager (14)<br />
-- CPathNode (1)<br />
-- CPad (75)<br />
-- COnscreenTimer (6)<br />
-- COnscreenCounterEntry (2)<br />
-- COcclusion (5)<br />
-- COccluder (3)<br />
-- CObjectSaveStructure (2)<br />
-- CObjectData (2)<br />
-- CMovingThings (5)<br />
-- CMouseControllerState (3)<br />
-- CMotionBlurStreaks (4)<br />
-- CMirrors (8)<br />
-- CMessages (28)<br />
-- CMenuManager (61)<br />
-- CLocalisation (18)<br />
-- CLoadingScreen (20)<br />
-- CLoadedCarGroup (8)<br />
-- CLoadMonitor (7)<br />
-- CKeyboardState (1)<br />
-- CIplStore (34)<br />
-- CIniFile (1)<br />
-- CInformGroupEventQueue (4)<br />
-- CInformGroupEvent (3)<br />
-- CInformFriendsEventQueue (4)<br />
-- CHudColours (5)<br />
-- CHandShaker (3)<br />
-- CGridRef (5)<br />
-- CGlass (19)<br />
-- CGeneral (9)<br />
-- CGarages (21)<br />
-- CGarage (4)<br />
-- CGangs (8)<br />
-- CGamma (2)<br />
-- CGameLogic (27)<br />
-- CGame (22)<br />
-- CFireManager (24)<br />
-- CFire (5)<br />
-- CFileMgr (17)<br />
-- CFileLoader (47)<br />
-- CFallingGlassPane (2)<br />
-- CExplosion (12)<br />
-- CEscalators (4)<br />
-- CEscalator (5)<br />
-- CEntryExitManager (18)<br />
-- CDraw (2)<br />
+<summary>See list of categories</summary>
 - CDoor (6)<br />
-- CDirectory (10)<br />
-- CDebug (1)<br />
-- CDarkel (19)<br />
-- CDamageManager (27)<br />
-- CCutsceneMgr (35)<br />
-- CCustomRoadsignMgr (9)<br />
-- CCustomCarPlateMgr (14)<br />
-- CCustomBuildingPipeline (7)<br />
-- CCurves (6)<br />
-- CCurrentVehicle (2)<br />
-- CCullZones (21)<br />
-- CCrime (2)<br />
-- CCreepingFire (3)<br />
-- CCranes (5)<br />
-- CCover (16)<br />
-- CCoronas (11)<br />
-- CControllerState (2)<br />
+- CPatrolRoute (3)<br />
 - CControllerConfigManager (58)<br />
-- CCompressedMatrixNotAligned (2)<br />
-- CColourSet (2)<br />
-- CCollision (59)<br />
-- CClock (9)<br />
-- CCheckpoints (8)<br />
-- CCheckpoint (1)<br />
-- CCheat (72)<br />
-- CCarGenerator (8)<br />
-- CBulletTraces (5)<br />
-- CBulletInfo (4)<br />
-- CBrightLights (4)<br />
-- CBridge (4)<br />
-- CBouncingPanel (3)<br />
-- CBirds (6)<br />
-- CActiveOccluder (2)<br />
-- CAcquaintance (5)<br />
-- CAccidentManager (5)<br />
-- C3dMarkers (20)<br />
-- C3dMarker (6)<br />
-- BreakObject_c (9)<br />
-- BreakManager_c (6)<br />
+- CFormation (9)<br />
+- CHandShaker (3)<br />
+- CCutsceneMgr (35)<br />
+- CFileMgr (17)<br />
+- CPedStuckChecker (1)<br />
+- CPlayerRelationshipRecorder (5)<br />
+- CRemote (2)<br />
+- CLoadedCarGroup (8)<br />
+- RenderBuffer (4)<br />
+- CPedGroup (12)<br />
+- CPedGroupMembership (18)<br />
+- RwHelper (24)<br />
+- CPad (76)<br />
+- CEscalator (5)<br />
+- CPedAttractorManager (14)<br />
 - BoneNode_c (17)<br />
 - BoneNodeManager_c (8)<br />
-- CEventVehicleToSteal (2)<br />
-- CEventVehicleOnFire (3)<br />
-- CEventVehicleHitAndRun (3)<br />
-- CEventVehicleDied (3)<br />
-- CEventVehicleDamageWeapon (2)<br />
-- CEventVehicleDamageCollision (2)<br />
-- CEventVehicleDamage (5)<br />
-- CEventVehicleCollision (3)<br />
-- CEventStuckInAir (4)<br />
-- CEventSoundQuiet (3)<br />
-- CEventSeenPanickedPed (2)<br />
-- CEventSeenCop (1)<br />
-- CEventScriptedAttractor (1)<br />
-- CEventScriptCommand (8)<br />
-- CEventPotentialWalkIntoVehicle (2)<br />
-- CEventPotentialWalkIntoPed (3)<br />
-- CEventPotentialWalkIntoObject (2)<br />
-- CEventPotentialWalkIntoFire (2)<br />
-- CEventPlayerCommandToGroupGather (1)<br />
-- CEventPlayerCommandToGroupAttack (2)<br />
-- CEventPlayerCommandToGroup (2)<br />
-- CEventPlayerCollisionWithPed (1)<br />
-- CEventPedCollisionWithPlayer (1)<br />
-- CEventPedCollisionWithPed (3)<br />
-- CEventPassObject (2)<br />
-- CEventOnFire (1)<br />
-- CEventObjectCollision (2)<br />
-- CEventNewGangMember (1)<br />
-- CEventLeanOnVehicle (2)<br />
-- CEventLeaderQuitEnteringCarAsDriver (2)<br />
-- CEventLeaderExitedCarAsDriver (2)<br />
-- CEventLeaderEntryExit (1)<br />
-- CEventLeaderEnteredCarAsDriver (2)<br />
-- CEventKnockOffBike (8)<br />
-- CEventInAir (2)<br />
-- CEventHitByWaterCannon (2)<br />
-- CEventHandlerHistory (10)<br />
-- CEventGunShotWhizzedBy (2)<br />
-- CEventGunShot (5)<br />
-- CEventGroup (12)<br />
-- CEventGlobalGroup (3)<br />
-- CEventEscalator (1)<br />
-- CEventEditableResponse (11)<br />
-- CEventDontJoinPlayerGroup (1)<br />
-- CEventDanger (4)<br />
-- CEventDamage (20)<br />
-- CEventCopCarBeingStolen (2)<br />
-- CEventCarUpsideDown (2)<br />
-- CEventBuildingCollision (4)<br />
-- CEventAttractor (4)<br />
-- CEventAreaCodes (3)<br />
-- CEventAcquaintancePedHateBadlyLit (2)<br />
-- CEventAcquaintancePedHate (1)<br />
-- CEventAcquaintancePed (4)<br />
-- CEvent (3)<br />
-- CVehiclePool (1)<br />
-- CTaskPool (1)<br />
-- CTaskAllocatorPool (1)<br />
-- CPtrNodeSingleLinkPool (1)<br />
-- CPtrNodeDoubleLinkPool (1)<br />
-- CPointRoutePool (1)<br />
-- CPedPool (2)<br />
-- CPedIntelligencePool (1)<br />
-- CPedAttractorPool (1)<br />
-- CObjectPool (2)<br />
-- CNodeRoutePool (1)<br />
-- CIplDefPool (1)<br />
-- CEventPool (1)<br />
-- CEntryInfoNodePool (1)<br />
-- CDummyPool (1)<br />
-- CColModelPool (1)<br />
-- CBuildingPool (1)<br />
-- CWeaponModelInfo (3)<br />
-- CVehicleModelInfo (75)<br />
-- CTimeModelInfo (2)<br />
-- CTimeInfo (6)<br />
-- CPedModelInfo (9)<br />
-- CModelInfo (28)<br />
-- CLodAtomicModelInfo (3)<br />
-- CLinkedUpgradeList (2)<br />
-- CDamageAtomicModelInfo (4)<br />
-- CClumpModelInfo (24)<br />
-- CAtomicModelInfo (9)<br />
-- CTrailer (13)<br />
-- CHeli (11)<br />
-- CBoat (23)<br />
-- CAutomobile (99)<br />
-- Fx_c (8)<br />
+- IKChainManager_c (17)<br />
+- IKChain_c (20)<br />
+- CCheckpoint (1)<br />
+- CCheckpoints (8)<br />
+- CWeaponEffects (9)<br />
+- CBouncingPanel (3)<br />
+- CRope (7)<br />
+- CRopes (11)<br />
+- CWeaponInfo (10)<br />
+- CCurrentVehicle (2)<br />
+- CCurves (6)<br />
+- CPlaceName (2)<br />
+- CUserDisplay (2)<br />
+- COnscreenTimer (6)<br />
+- COnscreenCounterEntry (2)<br />
+- CPedPlacement (3)<br />
+- CWindModifiers (2)<br />
+- CWorld (95)<br />
+- CStreamingInfo (7)<br />
+- CStreaming (94)<br />
+- CdStream (9)<br />
+- CMirrors (8)<br />
+- CFire (5)<br />
+- CExplosion (12)<br />
+- CClothes (11)<br />
+- CBulletInfo (4)<br />
+- CRestart (11)<br />
+- CSetPiece (3)<br />
+- CSetPieces (5)<br />
+- CDamageManager (27)<br />
+- CCreepingFire (3)<br />
+- BreakManager_c (6)<br />
+- BreakObject_c (9)<br />
+- CFireManager (24)<br />
+- CVehicleRecording (29)<br />
+- CBrightLights (4)<br />
+- CPointLights (7)<br />
+- CShinyTexts (4)<br />
+- CPedTaskPair (1)<br />
+- CDirectory (10)<br />
+- CBulletTraces (5)<br />
+- CDebug (1)<br />
+- CGame (23)<br />
+- CControllerState (2)<br />
+- CKeyboardState (1)<br />
+- CMouseControllerState (3)<br />
+- CReferences (4)<br />
+- CShotInfo (5)<br />
+- SurfaceInfos_c (49)<br />
+- CRenderer (33)<br />
+- CObjectData (2)<br />
+- CObjectSaveStructure (2)<br />
+- CCompressedMatrixNotAligned (2)<br />
+- CVisibilityPlugins (84)<br />
+- CPedIntelligence (52)<br />
+- CPedGroupIntelligence (27)<br />
+- CCollision (61)<br />
+- CTrafficLights (12)<br />
+- CMotionBlurStreaks (4)<br />
+- CRegisteredMotionBlurStreak (2)<br />
+- CCover (16)<br />
+- CVehicleAnimGroup (5)<br />
+- CVehicleAnimGroupData (5)<br />
+- CPedDamageResponseCalculator (6)<br />
+- CPedClothesDesc (7)<br />
+- CTimer (13)<br />
+- CTagManager (19)<br />
+- cBuoyancy (9)<br />
+- CWanted (33)<br />
+- CCrime (2)<br />
+- CEscalators (4)<br />
+- cTransmission (4)<br />
+- CTheZones (21)<br />
+- CMenuManager (61)<br />
+- CSprite2d (33)<br />
+- CCheat (72)<br />
+- CBirds (6)<br />
+- WaterCreature_c (3)<br />
+- WaterCreatureManager_c (7)<br />
+- CCustomRoadsignMgr (9)<br />
+- COcclusion (5)<br />
+- COccluder (3)<br />
+- CActiveOccluder (2)<br />
+- CPostEffects (38)<br />
+- CIniFile (1)<br />
+- CStencilShadowObject (3)<br />
+- CFont (39)<br />
+- CGameLogic (27)<br />
+- CStuckCarCheck (8)<br />
+- CUpsideDownCarCheck (5)<br />
+- CMessages (28)<br />
+- CPlayerPedData (5)<br />
+- CTimeCycle (20)<br />
+- CColourSet (2)<br />
+- CSkidmarks (7)<br />
+- CMovingThings (5)<br />
+- CRoadBlocks (8)<br />
+- CBridge (4)<br />
+- CCranes (5)<br />
+- CGridRef (5)<br />
+- CShopping (30)<br />
+- CInformFriendsEventQueue (4)<br />
+- C3dMarkers (20)<br />
+- C3dMarker (6)<br />
+- CSpecialFX (7)<br />
+- CFallingGlassPane (2)<br />
+- CGlass (19)<br />
+- CClock (9)<br />
+- CClouds (21)<br />
+- CCoronas (11)<br />
+- CRegisteredCorona (1)<br />
+- CDraw (2)<br />
+- CEntryExitManager (18)<br />
+- CEntryExit (11)<br />
+- CInformGroupEvent (3)<br />
+- CInformGroupEventQueue (4)<br />
+- CGangs (8)<br />
+- CReplay (47)<br />
+- CDarkel (19)<br />
+- CGeneral (9)<br />
+- CGamma (2)<br />
+- CHudColours (5)<br />
+- CTxdStore (26)<br />
+- CCarEnterExit (32)<br />
+- CEntityScanner (4)<br />
+- CPedType (13)<br />
+- CAcquaintance (5)<br />
+- CWeather (13)<br />
+- CPathNode (1)<br />
+- CLoadMonitor (7)<br />
+- CPedStats (5)<br />
+- CCarGenerator (8)<br />
+- CTheCarGenerators (7)<br />
+- CCullZones (21)<br />
+- CSpecialPlateHandler (4)<br />
+- CAccidentManager (5)<br />
+- CStuntJumpManager (7)<br />
+- CLocalisation (18)<br />
+- CSimpleVariablesSaveStructure (2)<br />
+- CPedGeometryAnalyser (38)<br />
+- CIplStore (34)<br />
+- cHandlingDataMgr (11)<br />
+- CLoadingScreen (20)<br />
+- ModelIndices (2)<br />
+- CWaterCannons (4)<br />
+- CWaterCannon (5)<br />
+- CLines (3)<br />
+- CSprite (15)<br />
+- CPlaneTrail (3)<br />
+- CPlaneTrails (4)<br />
+- CPickup (12)<br />
+- CPickups (37)<br />
+- CPedIK (9)<br />
+- CCustomBuildingPipeline (7)<br />
+- Securom (2)<br />
+- Rs (27)<br />
+- VideoMode (4)<br />
+- CCoverPoint (3)<br />
+- CCredits (6)<br />
+- CIdleCam (14)<br />
+- CVehicleSaveStructure (2)<br />
+- CPedSaveStructure (2)<br />
+- CCopPed (7)<br />
+- CPlayerSkin (4)<br />
+- CCivilianPed (3)<br />
+- CPlaceable (16)<br />
+- CEntity (70)<br />
+- CDummy (1)<br />
+- CDummyObject (2)<br />
+- CObject (48)<br />
+- CCutsceneObject (6)<br />
+- CHandObject (3)<br />
+- CBuilding (2)<br />
+- CAnimatedBuilding (3)<br />
+- D3DResourceSystem (25)<br />
+- CStaticShadow (1)<br />
+- CRealTimeShadow (8)<br />
+- CShadowCamera (19)<br />
+- ProcObjectMan_c (8)<br />
+- ProcSurfaceInfo_c (4)<br />
+- CPlantColEntEntry (2)<br />
+- CPlantMgr (19)<br />
+- CPlantLocTri (3)<br />
+- CGrassRenderer (12)<br />
+- CPPTriPlantBuffer (7)<br />
+- CPlantSurfPropMgr (4)<br />
+- RwCore (4)<br />
+- Common (9)<br />
+- CCarAI (25)<br />
+- CCarFXRenderer (10)<br />
 - FxSystemBP_c (10)<br />
 - FxSphere_c (4)<br />
 - FxMemoryPool_c (5)<br />
-- FxInfoManager_c (4)<br />
+- FxInfoManager_c (5)<br />
+- FxManager_c (25)<br />
 - FxEmitterPrt_c (1)<br />
-- CAEWeaponAudioEntity (20)<br />
-- CAEWaterCannonAudioEntity (7)<br />
-- CAETwinLoopSoundEntity (7)<br />
-- CAEPedlessSpeechAudioEntity (11)<br />
-- CAEPedSpeechAudioEntity (58)<br />
-- CAEGlobalWeaponAudioEntity (6)<br />
-- CAEFireAudioEntity (7)<br />
-- CAEExplosionAudioEntity (3)<br />
-- CAEDoorAudioEntity (6)<br />
-- CAECollisionAudioEntity (17)<br />
-- CAEWaveDecoder (9)<br />
-- CAEWMADecoder (11)<br />
-- CAEVorbisDecoder (13)<br />
-- CAETrackLoader (1)<br />
-- CAEStreamingDecoder (2)<br />
-- CAEStreamTransformer (2)<br />
-- CAEMP3TrackLoader (7)<br />
-- CAEMP3BankLoader (13)<br />
-- CAEMFDecoder (10)<br />
-- CAEDataStream (20)<br />
-- CAEBankLoader (6)<br />
-- CAEUserRadioTrackManager (15)<br />
-- CAESoundManager (14)<br />
-- CAECutsceneTrackManager (8)<br />
-- CAEAudioHardware (54)<br />
-- CAEAudioChannel (12)<br />
-- CAudioZones (5)<br />
-- CAudioEngine (82)<br />
-- CAEStreamThread (14)<br />
-- CAESound (18)<br />
-- CAESmoothFadeThread (10)<br />
-- CAEAudioUtility (11)<br />
-- CAEAudioEnvironment (6)<br />
-- CEntitySeekPosCalculatorXYOffset (1)<br />
-- CEntitySeekPosCalculatorStandard (1)<br />
-- CEntitySeekPosCalculatorRadiusAngleOffset (1)<br />
-- CEntitySeekPosCalculatorFixedPos (1)<br />
-- CTaskComplexSeekEntityStandard (9)<br />
-- CTaskComplexSeekEntityRadiusAngleOffset (9)<br />
-- CTaskComplexSeekEntity<CEntitySeekPosCalculatorXYOffset> (9)<br />
-- CTaskSimpleWaitUntilPedIsOutCar (6)<br />
-- CTaskSimpleWaitUntilPedIsInCar (6)<br />
-- CTaskSimpleWaitUntilLeaderAreaCodesMatch (4)<br />
-- CTaskSimpleWaitUntilAreaCodesMatch (6)<br />
-- CTaskSimpleWaitForBus (6)<br />
-- CTaskSimpleUseAtm (4)<br />
-- CTaskSimpleUninterruptable (1)<br />
-- CTaskSimpleTurn180 (6)<br />
-- CTaskSimpleTired (3)<br />
-- CTaskSimpleThrowProjectile (9)<br />
-- CTaskSimpleThrowControl (6)<br />
-- CTaskSimpleSwim (11)<br />
-- CTaskSimpleStealthKill (7)<br />
-- CTaskSimpleStandUp (8)<br />
-- CTaskSimpleStandStill (3)<br />
-- CTaskSimpleSitIdle (7)<br />
-- CTaskSimpleSitDown (8)<br />
-- CTaskSimpleShakeFist (8)<br />
-- CTaskSimpleSetPedAsAutoDriver (6)<br />
-- CTaskSimpleSetKindaStayInSamePlace (6)<br />
-- CTaskSimpleSetCharIgnoreWeaponRangeFlag (6)<br />
-- CTaskSimpleSetCharDecisionMaker (6)<br />
-- CTaskSimpleSay (6)<br />
-- CTaskSimpleRunTimedAnim (7)<br />
-- CTaskSimpleRunAnim (5)<br />
-- CTaskSimplePutDownEntity (3)<br />
-- CTaskSimplePlayerOnFire (6)<br />
-- CTaskSimplePlayHandSignalAnim (2)<br />
-- CTaskSimplePickUpEntity (4)<br />
-- CTaskSimplePickUpBike (9)<br />
-- CTaskSimplePause (4)<br />
-- CTaskSimpleLookAbout (3)<br />
-- CTaskSimpleLeaveGroup (2)<br />
-- CTaskSimpleLand (6)<br />
-- CTaskSimpleKillPedWithCar (7)<br />
-- CTaskSimpleJump (8)<br />
-- CTaskSimpleInAir (4)<br />
-- CTaskSimpleIKPointArm (6)<br />
-- CTaskSimpleIKManager (8)<br />
-- CTaskSimpleIKLookAt (8)<br />
-- CTaskSimpleIKChain (9)<br />
-- CTaskSimpleHurtPedWithCar (6)<br />
-- CTaskSimpleHoldEntity (14)<br />
-- CTaskSimpleHitWall (3)<br />
-- CTaskSimpleHitHead (4)<br />
-- CTaskSimpleHitFromRight (3)<br />
-- CTaskSimpleHitFromLeft (3)<br />
-- CTaskSimpleHitFromFront (3)<br />
-- CTaskSimpleHitFromBehind (3)<br />
-- CTaskSimpleHitFromBack (3)<br />
-- CTaskSimpleHitByGunFromRight (3)<br />
-- CTaskSimpleHitByGunFromRear (3)<br />
-- CTaskSimpleHitByGunFromLeft (3)<br />
-- CTaskSimpleHitByGunFromFront (3)<br />
-- CTaskSimpleHandsUp (4)<br />
-- CTaskSimpleGunControl (6)<br />
-- CTaskSimpleGoToPointFine (8)<br />
-- CTaskSimpleGoToPoint (6)<br />
-- CTaskSimpleGoTo (4)<br />
-- CTaskSimpleGiveCPR (6)<br />
-- CTaskSimpleGetUp (5)<br />
-- CTaskSimpleFinishBrain (2)<br />
-- CTaskSimpleFall (6)<br />
-- CTaskSimpleFacial (5)<br />
-- CTaskSimpleDuckToggle (6)<br />
-- CTaskSimpleDuck (15)<br />
-- CTaskSimpleDrownInCar (1)<br />
-- CTaskSimpleDrown (1)<br />
-- CTaskSimpleDie (7)<br />
-- CTaskSimpleCreateCarAndGetIn (6)<br />
-- CTaskSimpleCower (4)<br />
-- CTaskSimpleClimb (15)<br />
-- CTaskSimpleClearLookAt (6)<br />
-- CTaskSimpleCarWaitToSlowDown (6)<br />
-- CTaskSimpleCarWaitForDoorNotToBeInUse (7)<br />
-- CTaskSimpleCarSlowDragPedOut (10)<br />
-- CTaskSimpleCarSlowBeDraggedOut (9)<br />
-- CTaskSimpleCarShuffle (9)<br />
-- CTaskSimpleCarSetTempAction (6)<br />
-- CTaskSimpleCarSetPedSlowDraggedOut (6)<br />
-- CTaskSimpleCarOpenLockedDoorFromOutside (9)<br />
-- CTaskSimpleCarOpenDoorFromOutside (10)<br />
-- CTaskSimpleCarJumpOut (10)<br />
-- CTaskSimpleCarGoToPointNearDoorUntilDoorNotInUse (6)<br />
-- CTaskSimpleCarGetOut (10)<br />
-- CTaskSimpleCarGetIn (9)<br />
-- CTaskSimpleCarCloseDoorFromOutside (10)<br />
-- CTaskSimpleCarCloseDoorFromInside (10)<br />
-- CTaskSimpleCarAlign (10)<br />
-- CTaskSimpleBikeJacked (8)<br />
-- CTaskSimpleBeHit (8)<br />
-- CTaskSimpleArrestPed (3)<br />
-- CTaskSimpleAnim (1)<br />
-- CTaskSimpleAffectSecondaryBehaviour (5)<br />
-- CTaskSimpleAchieveHeading (5)<br />
-- CTaskComplexWanderFlee (6)<br />
-- CTaskComplexWanderCop (9)<br />
-- CTaskComplexWalkRoundObject (1)<br />
-- CTaskComplexWalkRoundFire (8)<br />
-- CTaskComplexWalkRoundBuildingAttempt (12)<br />
-- CTaskComplexWalkAlongsidePed (9)<br />
-- CTaskComplexWaitForDryWeather (7)<br />
-- CTaskComplexWaitForBackup (8)<br />
-- CTaskComplexWaitAtAttractor (7)<br />
-- CTaskComplexUseWaterCannon (5)<br />
-- CTaskComplexUseSwatRope (7)<br />
-- CTaskComplexUseScriptedBrain (8)<br />
-- CTaskComplexUseScriptedAttractor (7)<br />
-- CTaskComplexUseGoggles (5)<br />
-- CTaskComplexUseEffectSprinting (2)<br />
-- CTaskComplexUseEffectRunning (2)<br />
-- CTaskComplexUseEffect (8)<br />
-- CTaskComplexUseClosestFreeScriptedAttractorRun (4)<br />
-- CTaskComplexUseAttractorPartner (7)<br />
-- CTaskComplexUseAttractor (7)<br />
-- CTaskComplexTurnToFaceEntityOrCoord (9)<br />
-- CTaskComplexTreatAccident (7)<br />
-- CTaskComplexTrackEntity (11)<br />
-- CTaskComplexStuckInAir (6)<br />
-- CTaskComplexStealCar (8)<br />
-- CTaskComplexStareAtPed (7)<br />
-- CTaskComplexSmartFleeEntity (7)<br />
-- CTaskComplexSitDownThenIdleThenStandUp (9)<br />
-- CTaskComplexShuffleSeats (10)<br />
-- CTaskComplexSeekEntityAnyMeansXYOffset (5)<br />
-- CTaskComplexSeekEntityAiming (7)<br />
-- CTaskComplexSeekCoverUntilTargetDead (10)<br />
-- CTaskComplexRoadRage (9)<br />
-- CTaskComplexReactToGunAimedAt (8)<br />
-- CTaskComplexPolicePursuit (13)<br />
-- CTaskComplexPassObject (9)<br />
-- CTaskComplexPartnerShove (1)<br />
-- CTaskComplexPartnerGreet (7)<br />
-- CTaskComplexPartnerChat (1)<br />
-- CTaskComplexPartner (1)<br />
-- CTaskComplexOnFire (9)<br />
-- CTaskComplexObserveTrafficLightsAndAchieveHeading (5)<br />
-- CTaskComplexMoveBackAndJump (8)<br />
-- CTaskComplexMedicTreatInjuredPed (9)<br />
-- CTaskComplexLeaveCarAsPassengerWait (10)<br />
-- CTaskComplexLeaveCarAndFlee (8)<br />
-- CTaskComplexLeaveCarAndDie (3)<br />
-- CTaskComplexLeaveBoat (8)<br />
-- CTaskComplexLeaveAnyCar (7)<br />
-- CTaskComplexKillPedOnFootStealth (7)<br />
-- CTaskComplexKillPedOnFootMelee (10)<br />
-- CTaskComplexKillPedOnFoot (1)<br />
-- CTaskComplexKillPedGroupOnFoot (9)<br />
-- CTaskComplexJump (6)<br />
-- CTaskComplexInvestigateDisturbance (8)<br />
-- CTaskComplexInvestigateDeadPed (9)<br />
-- CTaskComplexInWater (7)<br />
-- CTaskComplexInAirAndLand (4)<br />
-- CTaskComplexHitResponse (7)<br />
-- CTaskComplexHitByGunResponse (8)<br />
-- CTaskComplexGoToPointAndStandStillTimed (6)<br />
-- CTaskComplexGoToPointAndStandStill (7)<br />
-- CTaskComplexGoToCarDoorAndStandStill (11)<br />
-- CTaskComplexGoToBoatSteeringWheel (6)<br />
-- CTaskComplexGetUpAndStandStill (5)<br />
-- CTaskComplexGetOnBoatSeat (8)<br />
-- CTaskComplexGangLeader (13)<br />
-- CTaskComplexFollowPointRoute (13)<br />
-- CTaskComplexFollowPedFootsteps (1)<br />
-- CTaskComplexFollowNodeRoute (19)<br />
-- CTaskComplexFollowLeaderAnyMeans (8)<br />
-- CTaskComplexFleeShooting (8)<br />
-- CTaskComplexFleePoint (11)<br />
-- CTaskComplexFleeEntity (8)<br />
-- CTaskComplexFleeAnyMeans (8)<br />
-- CTaskComplexFallToDeath (6)<br />
-- CTaskComplexFallAndGetUp (9)<br />
-- CTaskComplexFacial (9)<br />
-- CTaskComplexExtinguishFires (8)<br />
-- CTaskComplexEvasiveDiveAndGetUp (9)<br />
-- CTaskComplexEnterCarAsPassengerTimed (9)<br />
-- CTaskComplexEnterCarAsDriverTimed (9)<br />
-- CTaskComplexEnterCar (14)<br />
-- CTaskComplexEnterBoatAsDriver (8)<br />
-- CTaskComplexEnterAnyCarAsDriver (5)<br />
-- CTaskComplexDrivePointRoute (7)<br />
-- CTaskComplexDriveFireTruck (6)<br />
-- CTaskComplexDiveFromAttachedEntityAndGetUp (7)<br />
-- CTaskComplexDieInCar (6)<br />
-- CTaskComplexDie (5)<br />
-- CTaskComplexDestroyCarMelee (10)<br />
-- CTaskComplexDestroyCarArmed (10)<br />
-- CTaskComplexCopInCar (9)<br />
-- CTaskComplexCarSlowBeDraggedOut (11)<br />
-- CTaskComplexCarDriveMission (5)<br />
-- CTaskComplexCarDrive (11)<br />
-- CTaskComplexBeInGroup (10)<br />
-- CTaskComplexAvoidOtherPedWhileWandering (15)<br />
-- CTaskComplexAttractorPartnerWait (5)<br />
-- CPedGroupDefaultTaskAllocatorStandStill (2)<br />
-- CPedGroupDefaultTaskAllocatorFollowLimited (2)<br />
+- FxEmitter_c (7)<br />
+- Fx_c (8)<br />
+- CPedAttractor (20)<br />
+- CPedAttractorPedPlacer (1)<br />
+- CPedShelterAttractor (4)<br />
+- CGroupEventHandler (32)<br />
+- CEvent (3)<br />
+- CEventSeenPanickedPed (2)<br />
+- CEventCarUpsideDown (2)<br />
+- CEventPassObject (2)<br />
+- CEventLeanOnVehicle (2)<br />
+- CEventSeenCop (1)<br />
+- CEventOnFire (1)<br />
+- CEventRevived (7)<br />
+- CEventHandlerHistory (10)<br />
+- CEventEditableResponse (11)<br />
+- CEventDamage (20)<br />
+- CEventAttractor (4)<br />
+- CEventScriptedAttractor (1)<br />
+- CEventGunShot (5)<br />
+- CEventGunShotWhizzedBy (2)<br />
+- CEventGunAimedAt (11)<br />
+- CEventDeath (8)<br />
+- CEventDeadPed (9)<br />
+- CEventDraggedOutCar (10)<br />
+- CEventGotKnockedOverByCar (9)<br />
+- CEventKnockOffBike (8)<br />
+- CEventScriptCommand (8)<br />
+- CEventSoundQuiet (3)<br />
+- CEventPedToChase (7)<br />
+- CEventPedToFlee (7)<br />
+- CEventPotentialWalkIntoVehicle (2)<br />
+- CEventPotentialWalkIntoObject (2)<br />
+- CEventPotentialWalkIntoFire (2)<br />
+- CEventPotentialWalkIntoPed (3)<br />
+- CEventPedCollisionWithPed (3)<br />
+- CEventPedCollisionWithPlayer (1)<br />
+- CEventPlayerCollisionWithPed (1)<br />
+- CEventObjectCollision (2)<br />
+- CEventBuildingCollision (4)<br />
+- CEventVehicleToSteal (2)<br />
+- CEventVehicleDamage (5)<br />
+- CEventVehicleDamageWeapon (2)<br />
+- CEventVehicleDied (3)<br />
+- CEventVehicleOnFire (3)<br />
+- CEventVehicleHitAndRun (3)<br />
+- CEventVehicleCollision (3)<br />
+- CEventVehicleDamageCollision (2)<br />
+- CEventHitByWaterCannon (2)<br />
+- CEventInWater (8)<br />
+- CEventCreatePartnerTask (7)<br />
+- CEventInAir (2)<br />
+- CEventStuckInAir (4)<br />
+- CEventAcquaintancePed (4)<br />
+- CEventLeaderEnteredCarAsDriver (2)<br />
+- CEventLeaderExitedCarAsDriver (2)<br />
+- CEventLeaderQuitEnteringCarAsDriver (2)<br />
+- CEventAreaCodes (3)<br />
+- CEventLeaderEntryExit (1)<br />
+- CEventSpecial (6)<br />
+- CEventFireNearby (8)<br />
+- CEventGroupEvent (10)<br />
+- CEventGroup (12)<br />
+- CEventHealthReallyLow (7)<br />
+- CEventGlobalGroup (3)<br />
+- CEventPlayerCommandToGroup (2)<br />
+- CEventPlayerCommandToGroupAttack (2)<br />
+- CEventPlayerCommandToGroupGather (1)<br />
+- CEventDontJoinPlayerGroup (1)<br />
+- CEventNewGangMember (1)<br />
+- CEventEscalator (1)<br />
+- CEventDanger (4)<br />
+- CEventSexyVehicle (7)<br />
+- CEventChatPartner (7)<br />
+- CEventCopCarBeingStolen (2)<br />
+- CEventHandler (72)<br />
+- CEventAcquaintancePedHate (1)<br />
+- CEventAcquaintancePedHateBadlyLit (2)<br />
+- CEventInteriorUseInfo (8)<br />
+- CEventLowAngerAtPlayer (5)<br />
+- CEventPedEnteredMyVehicle (9)<br />
+- CEventPotentialGetRunOver (9)<br />
+- CEventSexyPed (8)<br />
+- CEventSource (1)<br />
+- CRect (8)<br />
+- CMatrixLink (2)<br />
+- CMatrixLinkList (10)<br />
+- CEntryInfoNode (2)<br />
+- CEntryInfoList (1)<br />
+- CQuadTreeNode<T> (12)<br />
+- CNodeRoute (2)<br />
+- CKeyGen (4)<br />
+- CModelInfo (28)<br />
+- CBaseModelInfo (34)<br />
+- CAtomicModelInfo (9)<br />
+- CLodAtomicModelInfo (3)<br />
+- CLinkedUpgradeList (2)<br />
+- CVehicleModelInfo (75)<br />
+- CClumpModelInfo (24)<br />
+- CTimeModelInfo (2)<br />
+- CDamageAtomicModelInfo (4)<br />
+- CWeaponModelInfo (3)<br />
+- CPedModelInfo (9)<br />
+- CTimeInfo (6)<br />
+- CTempColModels (2)<br />
+- CColSphere (5)<br />
+- CColLine (1)<br />
+- CColTrianglePlane (2)<br />
+- CBox (2)<br />
+- CColModel (9)<br />
+- CCollisionData (8)<br />
+- CColStore (23)<br />
+- CColAccel (11)<br />
+- CPedScriptedTaskRecord (5)<br />
+- CPedScriptedTaskRecordData (8)<br />
+- CScriptedBrainTaskEntry (1)<br />
+- CScriptedBrainTaskStore (4)<br />
+- CTask (4)<br />
 - CPedGroupDefaultTaskAllocatorFollowAnyMeans (2)<br />
+- CPedGroupDefaultTaskAllocatorFollowLimited (2)<br />
+- CPedGroupDefaultTaskAllocatorStandStill (2)<br />
 - CPedGroupDefaultTaskAllocatorChat (2)<br />
+- CPedGroupDefaultTaskAllocatorSitInLeaderCar (2)<br />
+- CPedGroupDefaultTaskAllocatorRandom (2)<br />
 - CTaskAllocator (3)<br />
-- CTaskAllocatorPlayerCommandAttack (3)<br />
+- CTaskAllocatorKillThreatsBasic (6)<br />
 - CTaskAllocatorKillThreatsDriveby (5)<br />
 - CTaskAllocatorKillThreatsBasicRandomGroup (2)<br />
 - CTaskAllocatorKillOnFoot (4)<br />
 - CTaskAllocatorAttack (5)<br />
-- CTaskManager (18)<br />
+- CTaskAllocatorPlayerCommandAttack (3)<br />
+- CTaskComplexUseClosestFreeScriptedAttractorRun (4)<br />
+- CTaskComplexUseClosestFreeScriptedAttractorSprint (4)<br />
+- CTaskComplexUseClosestFreeScriptedAttractor (8)<br />
+- CTaskSimpleChoking (8)<br />
+- CTaskSimpleLeaveGroup (2)<br />
+- CTaskComplexDiveFromAttachedEntityAndGetUp (7)<br />
+- CTaskGangHasslePed (7)<br />
+- CTaskGoToVehicleAndLean (9)<br />
+- CTaskLeanOnVehicle (5)<br />
+- CTaskComplexCarSlowBeDraggedOut (11)<br />
+- CTaskComplexCarSlowBeDraggedOutAndStandUp (9)<br />
+- CTaskComplexDestroyCar (9)<br />
+- CTaskComplexDestroyCarArmed (10)<br />
+- CTaskComplexDestroyCarMelee (10)<br />
+- CTaskComplexDieInCar (6)<br />
+- CTaskComplexDragPedFromCar (6)<br />
+- CTaskComplexDrivePointRoute (7)<br />
+- CTaskComplexEvasiveCower (8)<br />
+- CTaskComplexEvasiveDiveAndGetUp (9)<br />
+- CTaskComplexEvasiveStep (8)<br />
+- CTaskComplexExtinguishFires (8)<br />
+- CTaskComplexFallToDeath (6)<br />
+- CTaskComplexFleeAnyMeans (8)<br />
+- CTaskComplexFleeEntity (8)<br />
+- CTaskComplexFleePoint (11)<br />
+- CTaskComplexFleeShooting (8)<br />
+- CTaskComplexFollowLeaderAnyMeans (8)<br />
+- CTaskComplexFollowPatrolRoute (10)<br />
+- CTaskComplexFollowPointRoute (13)<br />
+- CTaskComplexGangJoinRespond (7)<br />
+- CTaskComplexGangLeader (13)<br />
+- CTaskComplexGetOnBoatSeat (8)<br />
+- CTaskComplexGoToAttractor (8)<br />
+- CTaskComplexGoToBoatSteeringWheel (6)<br />
+- CTaskComplexGoToCarDoorAndStandStill (11)<br />
+- CTaskComplexGoToPointAiming (8)<br />
+- CTaskComplexGoToPointAndStandStillAndAchieveHeading (8)<br />
+- CTaskComplexGoToPointAnyMeans (7)<br />
+- CTaskComplexGoToPointShooting (3)<br />
+- CTaskComplexGotoDoorAndOpen (9)<br />
+- CTaskComplexHitByGunResponse (8)<br />
+- CTaskComplexHitResponse (7)<br />
+- CTaskComplexInWater (7)<br />
+- CTaskComplexInvestigateDeadPed (9)<br />
+- CTaskComplexInvestigateDisturbance (8)<br />
+- CTaskComplexKillPedGroupOnFoot (9)<br />
+- CTaskComplexKillPedOnFootMelee (10)<br />
+- CTaskComplexKillPedOnFootStealth (7)<br />
+- CTaskComplexLeaveCarAndDie (3)<br />
+- CTaskComplexLeaveBoat (8)<br />
+- CTaskComplexLeaveCarAndFlee (8)<br />
+- CTaskComplexLeaveCarAsPassengerWait (10)<br />
+- CTaskComplexMoveBackAndJump (8)<br />
+- CTaskComplexOnFire (9)<br />
+- CTaskComplexOpenDriverDoor (4)<br />
+- CTaskComplexOpenPassengerDoor (4)<br />
+- CTaskComplexPassObject (9)<br />
+- CTaskComplexReactToGunAimedAt (8)<br />
+- CTaskComplexRoadRage (9)<br />
+- CTaskComplexScreamInCarThenLeave (9)<br />
+- CTaskComplexSeekCoverUntilTargetDead (10)<br />
+- CTaskComplexSeekEntityRadiusAngleOffset (9)<br />
+- CTaskComplexSeekEntityStandard (9)<br />
+- CTaskComplexSeekEntity<CEntitySeekPosCalculatorXYOffset> (10)<br />
+- CTaskComplexSeekEntityAiming (7)<br />
+- CTaskComplexSeekEntityAnyMeansXYOffset (5)<br />
+- CTaskComplexShuffleSeats (10)<br />
+- CTaskComplexSignalAtPed (7)<br />
+- CTaskComplexSitDownThenIdleThenStandUp (9)<br />
+- CTaskComplexSmartFleeEntity (7)<br />
+- CTaskComplexSmartFleePoint (12)<br />
+- CTaskComplexStareAtPed (7)<br />
+- CTaskComplexStealCar (8)<br />
+- CTaskComplexTrackEntity (11)<br />
+- CTaskComplexTurnToFaceEntityOrCoord (9)<br />
+- CTaskComplexUseAttractor (7)<br />
+- CTaskComplexUseAttractorPartner (7)<br />
+- CTaskComplexAttractorPartnerWait (5)<br />
+- CTaskComplexUseEffect (8)<br />
+- CTaskComplexUseEffectRunning (2)<br />
+- CTaskComplexUseEffectSprinting (2)<br />
+- CTaskComplexUsePairedAttractor (11)<br />
+- CTaskComplexUseScriptedBrain (8)<br />
+- CTaskComplexUseScriptedAttractor (7)<br />
+- CTaskComplexWaitAtAttractor (7)<br />
+- CTaskComplexWaitForBus (7)<br />
+- CTaskComplexWaitForBackup (8)<br />
+- CTaskComplexWaitForDryWeather (7)<br />
+- CTaskComplexWalkAlongsidePed (9)<br />
+- CTaskComplexWalkRoundBuildingAttempt (12)<br />
+- CTaskComplexWalkRoundFire (8)<br />
+- CTaskComplexWanderFlee (6)<br />
+- CTaskSimpleAffectSecondaryBehaviour (5)<br />
+- CTaskSimpleArrestPed (3)<br />
+- CTaskSimpleBeHit (8)<br />
+- CTaskSimpleBikeJacked (8)<br />
+- CTaskSimpleCarAlign (10)<br />
+- CTaskSimpleCarCloseDoorFromInside (10)<br />
+- CTaskSimpleCarCloseDoorFromOutside (10)<br />
+- CTaskSimpleCarFallOut (9)<br />
+- CTaskSimpleCarForcePedOut (6)<br />
+- CTaskSimpleCarGetOut (10)<br />
+- CTaskSimpleCarGetIn (9)<br />
+- CTaskSimpleCarGoToPointNearDoorUntilDoorNotInUse (6)<br />
+- CTaskSimpleCarOpenDoorFromOutside (10)<br />
+- CTaskSimpleCarJumpOut (10)<br />
+- CTaskSimpleCarOpenLockedDoorFromOutside (9)<br />
+- CTaskSimpleCarSetPedSlowDraggedOut (6)<br />
+- CTaskSimpleCarSetTempAction (6)<br />
+- CTaskSimpleCarShuffle (9)<br />
+- CTaskSimpleCarSlowBeDraggedOut (9)<br />
+- CTaskSimpleCarWaitToSlowDown (6)<br />
+- CTaskSimpleCarWaitForDoorNotToBeInUse (7)<br />
+- CTaskSimpleCower (4)<br />
+- CTaskSimpleClearLookAt (6)<br />
+- CTaskSimpleDieInCar (5)<br />
+- CTaskSimpleDoHandSignal (6)<br />
+- CTaskSimpleDrown (1)<br />
+- CTaskSimpleDrownInCar (1)<br />
+- CTaskSimpleDuckToggle (6)<br />
+- CTaskSimpleEvasiveDive (8)<br />
+- CTaskSimpleEvasiveStep (6)<br />
+- CTaskSimpleFightingControl (7)<br />
+- CTaskSimpleFinishBrain (2)<br />
+- CTaskSimpleGunControl (6)<br />
+- CTaskSimpleHandsUp (4)<br />
+- CTaskSimpleHitByGunFromFront (3)<br />
+- CTaskSimpleHitByGunFromLeft (3)<br />
+- CTaskSimpleHitByGunFromRear (3)<br />
+- CTaskSimpleHitByGunFromRight (3)<br />
+- CTaskSimpleHitFromBack (3)<br />
+- CTaskSimpleHitFromBehind (3)<br />
+- CTaskSimpleHitFromFront (3)<br />
+- CTaskSimpleHitFromLeft (3)<br />
+- CTaskSimpleHitFromRight (3)<br />
+- CTaskSimpleHitWall (3)<br />
+- CTaskSimpleKillPedWithCar (7)<br />
+- CTaskSimpleHurtPedWithCar (6)<br />
+- CTaskSimpleLookAbout (3)<br />
+- CTaskSimpleOnEscalator (5)<br />
+- CTaskSimplePickUpBike (9)<br />
+- CTaskSimplePlayerOnFire (6)<br />
+- CTaskSimpleRunTimedAnim (7)<br />
+- CTaskSimpleSay (6)<br />
+- CTaskSimpleSetCharDecisionMaker (6)<br />
+- CTaskSimpleSetCharIgnoreWeaponRangeFlag (6)<br />
+- CTaskSimpleSetKindaStayInSamePlace (6)<br />
+- CTaskSimpleSetPedAsAutoDriver (6)<br />
+- CTaskSimpleShakeFist (8)<br />
+- CTaskSimpleSitDown (8)<br />
+- CTaskSimpleSitIdle (7)<br />
+- CTaskSimpleStandUp (8)<br />
+- CTaskSimpleThrowControl (6)<br />
+- CTaskSimpleTired (3)<br />
+- CTaskSimpleUseAtm (4)<br />
+- CTaskSimpleTurn180 (6)<br />
+- CTaskSimpleWaitForBus (6)<br />
+- CTaskSimpleWaitUntilAreaCodesMatch (6)<br />
+- CTaskSimpleWaitUntilLeaderAreaCodesMatch (4)<br />
+- CTaskSimpleWaitUntilPedIsInCar (6)<br />
+- CTaskSimpleWaitUntilPedIsOutCar (6)<br />
+- CTaskSimpleCarSlowDragPedOut (10)<br />
+- CTaskSimpleCreateCarAndGetIn (6)<br />
+- CTaskComplexEnterAnyCarAsDriver (5)<br />
+- CTaskComplexLeaveAnyCar (7)<br />
+- CTaskSimpleAbseil (3)<br />
+- CTaskComplexWanderCop (9)<br />
+- CTaskComplexUseMobilePhone (10)<br />
+- CTaskSimpleStandStill (3)<br />
+- CTaskSimpleScratchHead (4)<br />
+- CTaskSimpleUseGun (21)<br />
+- CTaskComplexObserveTrafficLightsAndAchieveHeading (5)<br />
+- CTaskSimpleInAir (4)<br />
+- CTaskSimplePlayerOnFoot (12)<br />
+- CTaskComplexFollowPedFootsteps (9)<br />
+- CTaskComplexGetUpAndStandStill (5)<br />
+- CTaskComplexGoPickUpEntity (7)<br />
+- CTaskSimpleDie (7)<br />
+- CTaskSimpleDuck (15)<br />
+- CTaskComplexPolicePursuit (13)<br />
+- CTaskSimpleFacial (5)<br />
+- CTaskComplexCopInCar (9)<br />
+- CTaskComplexFacial (9)<br />
+- CTaskComplexInAirAndLand (4)<br />
+- CTaskSimpleGetUp (5)<br />
+- CTaskSimpleUninterruptable (1)<br />
+- CTaskComplexFallAndGetUp (9)<br />
+- CTaskComplexFollowNodeRoute (19)<br />
+- CTaskComplexFollowLeaderInFormation (8)<br />
+- CTaskSimpleTriggerLookAt (6)<br />
+- CTaskSimpleHitHead (4)<br />
+- CTaskUtilityLineUpPedWithCar (5)<br />
+- CTaskSimpleLand (6)<br />
+- CTaskSimpleSetStayInSamePlace (6)<br />
+- CTaskSimpleJump (8)<br />
+- CTaskSimpleFall (6)<br />
+- CTaskSimpleClimb (15)<br />
+- CTaskComplexPlayHandSignalAnim (9)<br />
+- CTaskComplexWaitForPed (8)<br />
+- CTaskComplexJump (6)<br />
+- CTaskComplexWanderStandard (10)<br />
+- CTaskComplexEnterCar (14)<br />
+- CTaskSimpleTogglePedThreatScanner (6)<br />
+- CTaskComplexUseGoggles (5)<br />
+- CTaskComplexBeInCouple (10)<br />
+- CTaskComplexGoToPointAndStandStill (7)<br />
+- CTaskSimpleAchieveHeading (5)<br />
+- CTaskSimpleGiveCPR (6)<br />
+- CTaskSimpleCarSetPedInAsPassenger (6)<br />
+- CTaskComplexDriveFireTruck (6)<br />
+- CTaskSimpleSwim (11)<br />
+- CTaskSimplePause (4)<br />
+- CTaskComplexEnterCarAsDriver (3)<br />
+- CTaskComplexEnterCarAsDriverTimed (9)<br />
+- CTaskComplexEnterCarAsPassenger (4)<br />
+- CTaskComplexEnterCarAsPassengerTimed (9)<br />
+- CTaskComplexEnterCarAsPassengerWait (8)<br />
+- CTaskSimpleNone (5)<br />
+- CTaskComplexKillPedOnFoot (9)<br />
+- CTaskSimpleThrowProjectile (9)<br />
+- CTaskSimpleGoToPoint (6)<br />
+- CTaskComplexWanderMedic (5)<br />
+- CTaskSimpleCarDriveTimed (5)<br />
+- CTaskComplexCarDriveWander (6)<br />
+- CTaskSimpleStealthKill (7)<br />
+- CTaskSimpleAnim (1)<br />
+- CTaskSimpleRunAnim (5)<br />
+- CTaskComplexWanderCriminal (6)<br />
+- CTaskComplexWanderProstitute (5)<br />
+- CTaskComplexPartnerGreet (7)<br />
+- CTaskComplexWalkRoundCar (13)<br />
+- CTaskComplexMedicTreatInjuredPed (9)<br />
+- CTaskSimplePlayHandSignalAnim (2)<br />
+- CTaskComplexCarDrive (11)<br />
+- CTaskComplexCarDriveMission (5)<br />
+- CTaskComplexKillPedFromBoat (7)<br />
+- CTaskComplexTreatAccident (7)<br />
+- CTaskComplexGoToPointAndStandStillTimed (6)<br />
+- CTaskComplexStuckInAir (6)<br />
+- CTaskSimpleHoldEntity (14)<br />
+- CTaskSimpleGoTo (4)<br />
+- CTaskComplexWander (16)<br />
+- CTaskSimplePutDownEntity (3)<br />
+- CTaskComplexUseSwatRope (7)<br />
+- CTaskSimpleGoToPointFine (8)<br />
+- CTaskSimpleIKChain (9)<br />
+- CTaskSimpleIKManager (8)<br />
+- CTaskSimpleIKPointArm (6)<br />
+- CTaskSimpleIKLookAt (8)<br />
+- CTaskComplexDie (5)<br />
+- CTaskComplexEnterBoatAsDriver (8)<br />
+- CTaskComplexUseWaterCannon (5)<br />
+- CTaskComplexDriveToPoint (9)<br />
+- CTaskSimpleSlideToCoord (7)<br />
+- CTaskSimplePickUpEntity (4)<br />
+- CTaskComplexBeInGroup (10)<br />
+- CTaskComplexBeCop (4)<br />
+- CTaskComplexAvoidOtherPedWhileWandering (15)<br />
+- CEntitySeekPosCalculatorStandard (1)<br />
+- CEntitySeekPosCalculatorRadiusAngleOffset (1)<br />
+- CEntitySeekPosCalculatorXYOffset (1)<br />
+- CEntitySeekPosCalculatorFixedPos (1)<br />
+- CTaskComplexChat (7)<br />
 - CTaskComplexSequence (13)<br />
-- CTask (4)<br />
-- CScriptedBrainTaskStore (4)<br />
-- CScriptedBrainTaskEntry (1)<br />
-- CPedScriptedTaskRecordData (8)<br />
-- CPedScriptedTaskRecord (5)<br />
-- CCopPed (7)<br />
-- CObject (48)<br />
-- CHandObject (3)<br />
-- CCutsceneObject (6)<br />
-- CDummyObject (2)<br />
-- CDummy (1)<br />
-- CCivilianPed (3)<br />
-- CPlaceable (16)<br />
-- CPhysical (56)<br />
-- CEntity (70)<br />
-- CBuilding (2)<br />
-- CAnimatedBuilding (3)<br />
-- CTempColModels (2)<br />
-- CCollisionData (8)<br />
-- CColTrianglePlane (2)<br />
-- CColStore (23)<br />
-- CColSphere (5)<br />
-- CColModel (9)<br />
-- CColLine (1)<br />
-- CColAccel (11)<br />
-- CBox (2)<br />
-- RtAnim (1)<br />
-- PipelinePlugin (3)<br />
+- CTaskManager (18)<br />
+- CTaskComplexUseSequence (6)<br />
+- CTaskSequences (2)<br />
+- CTaskTimer (1)<br />
+- C2dEffect (14)<br />
 - NodeNamePlugin (3)<br />
 - JPegPlugin (5)<br />
+- PipelinePlugin (3)<br />
+- RpAnimBlend (43)<br />
 - CCollisionPlugin (2)<br />
-- C2dEffect (14)<br />
 - BreakablePlugin (6)<br />
-- ProcSurfaceInfo_c (4)<br />
-- ProcObjectMan_c (8)<br />
-- CPlantSurfPropMgr (4)<br />
-- CPlantMgr (19)<br />
-- CPlantLocTri (3)<br />
-- CPlantColEntEntry (2)<br />
-- CPPTriPlantBuffer (7)<br />
-- CGrassRenderer (12)<br />
-- CRect (8)<br />
-- CQuadTreeNode<T> (12)<br />
-- CNodeRoute (2)<br />
-- CMatrixLinkList (10)<br />
-- CMatrixLink (2)<br />
-- CKeyGen (4)<br />
-- CEntryInfoNode (2)<br />
-- CEntryInfoList (1)<br />
-- CAnimManager (31)<br />
-- CAnimBlendStaticAssociation (6)<br />
-- CAnimBlendSequence (14)<br />
-- CAnimBlendNode (16)<br />
-- CAnimBlendHierarchy (16)<br />
-- CAnimBlendClumpData (6)<br />
-- CAnimBlendAssociation (20)<br />
-- CAnimBlendAssocGroup (15)<br />
-- CTheScripts (69)<br />
-- CStreamedScripts (12)<br />
-- InteriorManager_c (21)<br />
-- FurnitureManager_c (7)<br />
-- FurnitureGroup_c (6)<br />
-- CStaticShadow (1)<br />
-- CShadowCamera (19)<br />
-- CRealTimeShadow (8)<br />
-- VideoPlayer (6)<br />
-- Light (27)<br />
-- Input (5)<br />
-- Game (12)<br />
-- App (7)<br />
+- RtAnim (1)<br />
+- CDecisionMakerTypesFileLoader (7)<br />
+- CDecision (4)<br />
 - CText (9)<br />
 - CMissionTextOffsets (1)<br />
-- CKeyArray (4)<br />
 - CData (2)<br />
+- CKeyArray (4)<br />
+- CCustomCarEnvMapPipeline (37)<br />
+- CIplDefPool (1)<br />
+- CPedPool (2)<br />
+- CVehiclePool (1)<br />
+- CBuildingPool (1)<br />
+- CObjectPool (2)<br />
+- CDummyPool (1)<br />
+- CColModelPool (1)<br />
+- CTaskPool (1)<br />
+- CPedIntelligencePool (1)<br />
+- CPtrNodeSingleLinkPool (1)<br />
+- CPtrNodeDoubleLinkPool (1)<br />
+- CEntryInfoNodePool (1)<br />
+- CPointRoutePool (1)<br />
+- CEventPool (1)<br />
+- CNodeRoutePool (1)<br />
+- CTaskAllocatorPool (1)<br />
+- CPedAttractorPool (1)<br />
+- CAnimBlendAssocGroup (15)<br />
+- CAnimBlendAssociation (20)<br />
+- CAnimBlendClumpData (6)<br />
+- CAnimBlendHierarchy (16)<br />
+- CAnimBlendNode (16)<br />
+- CAnimBlendSequence (14)<br />
+- CAnimBlendStaticAssociation (6)<br />
+- CAnimManager (31)<br />
+- VideoPlayer (6)<br />
+- App (7)<br />
+- Input (5)<br />
+- Game (12)<br />
+- Light (27)<br />
 - Win (6)<br />
 - Ps (22)<br />
-- CCustomCarEnvMapPipeline (37)<br />
-- CCustomBuildingDNPipeline (14)<br />
-- RwCore (4)<br />
-- CDecisionMakerTypesFileLoader (7)<br />
-- Common (9)<br />
-- CPedAttractorPedPlacer (1)<br />
-- CCarAI (25)<br />
-- CTaskSimpleCarFallOut (9)<br />
+- CAEAudioEnvironment (6)<br />
+- CAEAudioUtility (11)<br />
+- CAESmoothFadeThread (10)<br />
+- CAESound (18)<br />
+- CAEStreamThread (14)<br />
+- CAudioEngine (82)<br />
+- CAudioZones (5)<br />
+- CAECollisionAudioEntity (18)<br />
+- CAEDoorAudioEntity (6)<br />
+- CAEExplosionAudioEntity (3)<br />
+- CAEFireAudioEntity (7)<br />
+- CAEFrontendAudioEntity (6)<br />
+- CAEGlobalWeaponAudioEntity (6)<br />
+- CAEPedlessSpeechAudioEntity (11)<br />
+- CAEPedSpeechAudioEntity (58)<br />
+- CAEWeaponAudioEntity (20)<br />
+- CAEPoliceScannerAudioEntity (17)<br />
+- CAEScriptAudioEntity (19)<br />
+- CAETwinLoopSoundEntity (7)<br />
+- CAEVehicleAudioEntity (106)<br />
+- CAEWaterCannonAudioEntity (7)<br />
+- CAEWeatherAudioEntity (5)<br />
+- CAEAudioChannel (12)<br />
+- CAEAudioHardware (55)<br />
+- CAEStaticChannel (8)<br />
+- CAEStreamingChannel (24)<br />
+- CAEBankLoader (6)<br />
+- CAEDataStream (20)<br />
+- CAEStreamTransformer (2)<br />
+- CAEMFDecoder (10)<br />
+- CAEMP3BankLoader (13)<br />
+- CAEMP3TrackLoader (7)<br />
+- CAEStreamingDecoder (2)<br />
+- CAETrackLoader (1)<br />
+- CAEVorbisDecoder (13)<br />
+- CAEWaveDecoder (9)<br />
+- CAEWMADecoder (11)<br />
+- CAECutsceneTrackManager (8)<br />
+- CAESoundManager (14)<br />
+- CAEUserRadioTrackManager (15)<br />
+- CAutomobile (101)<br />
+- CBoat (23)<br />
+- CHeli (11)<br />
+- CQuadBike (12)<br />
+- CTrailer (13)<br />
+- CVehicle (169)<br />
+- FurnitureGroup_c (6)<br />
+- FurnitureManager_c (7)<br />
+- InteriorManager_c (21)<br />
+- CScriptsForBrains (14)<br />
+- CTheScripts (69)<br />
+- CStreamedScripts (12)<br />
+- CScriptResourceManager (4)<br />
 
 </details>
 
-#### Partially reversed classes (115/701) [16%]
+#### Partially reversed categories (75/797) [9%]
 
 <details>
-<summary>See list of classes</summary>- C_PcSave (4/5) [80%]<br />
-- CWeather (10/13) [77%]<br />
-- CWeaponEffects (8/9) [89%]<br />
-- CWeapon (35/41) [85%]<br />
-- CWaterLevel (25/30) [83%]<br />
-- CStencilShadows (9/13) [69%]<br />
-- CSprite (9/15) [60%]<br />
-- CRopes (9/11) [82%]<br />
-- CRope (5/7) [71%]<br />
-- CRoadBlocks (7/8) [88%]<br />
-- CProjectileInfo (1/12) [8%]<br />
-- CPostEffects (35/38) [92%]<br />
-- CPopulation (64/66) [97%]<br />
-- CPopCycle (14/15) [93%]<br />
-- CPools (16/19) [84%]<br />
-- CPlayerInfo (25/28) [89%]<br />
-- CPickups (35/37) [95%]<br />
-- CPedList (3/7) [43%]<br />
+<summary>See list of categories</summary>
 - CPedGroupPlacer (1/4) [25%]<br />
-- CPedGroup (10/12) [83%]<br />
-- CPedGeometryAnalyser (9/38) [24%]<br />
-- CPedDamageResponseCalculator (2/7) [29%]<br />
-- CPathFind (54/56) [96%]<br />
+- CPopCycle (14/15) [93%]<br />
+- CInterestingEvents (3/7) [43%]<br />
 - CMenuSystem (20/21) [95%]<br />
-- CInterestingEvents (2/7) [29%]<br />
+- CPedList (5/7) [71%]<br />
 - CGenericGameStorage (5/19) [26%]<br />
-- CGangWars (32/35) [91%]<br />
-- CFormation (1/9) [11%]<br />
-- CFont (32/36) [89%]<br />
-- CEntryExit (10/11) [91%]<br />
-- CEntityScanner (3/4) [75%]<br />
-- CCustomBuildingRenderer (3/7) [43%]<br />
-- CClouds (20/21) [95%]<br />
+- C_PcSave (4/5) [80%]<br />
+- CFileLoader (47/48) [98%]<br />
 - CClothesBuilder (15/23) [65%]<br />
-- CClothes (10/11) [91%]<br />
-- CCarEnterExit (27/32) [84%]<br />
-- CCarCtrl (21/22) [95%]<br />
-- CCamera (91/110) [83%]<br />
-- CGroupEventHandler (30/32) [94%]<br />
-- CEventHandler (69/72) [96%]<br />
-- CBaseModelInfo (33/34) [97%]<br />
-- CVehicle (140/142) [99%]<br />
-- CTrain (20/40) [50%]<br />
-- CQuadBike (11/12) [92%]<br />
-- CPlane (14/23) [61%]<br />
-- CMonsterTruck (5/11) [45%]<br />
-- CBmx (7/10) [70%]<br />
-- CBike (22/40) [55%]<br />
+- CPopulation (64/66) [97%]<br />
+- CWaterLevel (25/35) [71%]<br />
+- CWeapon (35/41) [85%]<br />
+- CStats (38/51) [75%]<br />
+- CCarCtrl (27/110) [25%]<br />
+- CGarage (4/18) [22%]<br />
+- CGarages (21/27) [78%]<br />
+- CStencilShadows (12/13) [92%]<br />
+- CCamera (108/114) [95%]<br />
+- CGangWars (32/35) [91%]<br />
+- CPedGroups (2/11) [18%]<br />
+- CCustomCarPlateMgr (14/15) [93%]<br />
+- CPlayerInfo (26/29) [90%]<br />
+- CPathFind (54/62) [87%]<br />
+- CRadar (63/65) [97%]<br />
+- CCustomBuildingRenderer (3/7) [43%]<br />
+- CProjectileInfo (2/12) [17%]<br />
+- CPools (16/19) [84%]<br />
+- CPed (137/145) [94%]<br />
+- CPlayerPed (50/65) [77%]<br />
+- CPhysical (54/56) [96%]<br />
+- CRealTimeShadowManager (5/7) [71%]<br />
+- CShadows (26/31) [84%]<br />
+- CCam (20/45) [44%]<br />
 - FxSystem_c (31/35) [89%]<br />
 - FxPrimBP_c (1/2) [50%]<br />
-- FxManager_c (24/25) [96%]<br />
 - FxEmitterBP_c (2/9) [22%]<br />
-- CCarFXRenderer (9/10) [90%]<br />
-- CAEWeatherAudioEntity (4/5) [80%]<br />
-- CAEVehicleAudioEntity (102/106) [96%]<br />
-- CAEScriptAudioEntity (8/19) [42%]<br />
-- CAEPoliceScannerAudioEntity (13/17) [76%]<br />
-- CAEPedAudioEntity (16/20) [80%]<br />
-- CAEFrontendAudioEntity (4/6) [67%]<br />
-- CAERadioTrackManager (29/43) [67%]<br />
-- CAEAmbienceTrackManager (6/7) [86%]<br />
-- CAEStreamingChannel (21/24) [88%]<br />
-- CAEStaticChannel (7/8) [88%]<br />
-- CTaskUtilityLineUpPedWithCar (2/5) [40%]<br />
-- CTaskSimpleUseGun (18/19) [95%]<br />
-- CTaskSimpleRunNamedAnim (4/7) [57%]<br />
-- CTaskSimplePlayerOnFoot (11/12) [92%]<br />
-- CTaskSimpleJetPack (13/14) [93%]<br />
-- CTaskSimpleFightingControl (6/7) [86%]<br />
-- CTaskSimpleChoking (5/7) [71%]<br />
-- CTaskSimpleCarDrive (7/13) [54%]<br />
-- CTaskLeanOnVehicle (3/5) [60%]<br />
-- CTaskGoToVehicleAndLean (2/7) [29%]<br />
-- CTaskGangHassleVehicle (2/8) [25%]<br />
-- CTaskGangHasslePed (2/5) [40%]<br />
-- CTaskComplexWander (13/14) [93%]<br />
-- CTaskComplexWalkRoundCar (9/13) [69%]<br />
-- CTaskComplexWaitForBus (2/7) [29%]<br />
-- CTaskComplexUseClosestFreeScriptedAttractorSprint (2/4) [50%]<br />
-- CTaskComplexUseClosestFreeScriptedAttractor (6/8) [75%]<br />
-- CTaskComplexSunbathe (2/8) [25%]<br />
-- CTaskComplexSmartFleePoint (2/12) [17%]<br />
-- CTaskComplexSignalAtPed (4/7) [57%]<br />
-- CTaskComplexPlayHandSignalAnim (3/9) [33%]<br />
-- CTaskComplexLeaveCarAndWander (2/8) [25%]<br />
-- CTaskComplexKillPedOnFootArmed (9/11) [82%]<br />
-- CTaskComplexKillPedFromBoat (2/7) [29%]<br />
+- CEventScanner (1/4) [25%]<br />
+- CTaskGangHassleVehicle (4/8) [50%]<br />
 - CTaskComplexKillCriminal (9/11) [82%]<br />
-- CTaskComplexGotoDoorAndOpen (3/7) [43%]<br />
-- CTaskComplexGoToPointShooting (1/3) [33%]<br />
-- CTaskComplexGoToPointAnyMeans (3/7) [43%]<br />
-- CTaskComplexGoToPointAndStandStillAndAchieveHeading (3/7) [43%]<br />
-- CTaskComplexGoToPointAiming (5/8) [62%]<br />
-- CTaskComplexGoToAttractor (2/5) [40%]<br />
-- CTaskComplexGangJoinRespond (2/7) [29%]<br />
-- CTaskComplexFollowLeaderInFormation (1/7) [14%]<br />
-- CTaskComplexDragPedFromCar (1/2) [50%]<br />
-- CTaskComplexDestroyCar (8/9) [89%]<br />
-- CTaskComplexCarSlowBeDraggedOutAndStandUp (3/9) [33%]<br />
+- CTaskComplexKillPedOnFootArmed (9/11) [82%]<br />
+- CTaskComplexLeaveCarAndWander (4/8) [50%]<br />
+- CTaskSimpleBeKickedOnGround (4/8) [50%]<br />
+- CTaskSimpleDead (5/6) [83%]<br />
+- CTaskSimpleCarDrive (7/13) [54%]<br />
+- CTaskComplexPartnerChat (4/6) [67%]<br />
+- CTaskSimpleGangDriveBy (11/13) [85%]<br />
+- CTaskComplexHitPedWithCar (6/10) [60%]<br />
+- CTaskSimpleJetPack (13/14) [93%]<br />
+- CTaskComplexSunbathe (4/8) [50%]<br />
+- CTaskComplexCrossRoadLookAndAchieveHeading (5/9) [56%]<br />
+- CTaskComplexWalkRoundObject (5/8) [62%]<br />
+- CTaskSimpleCarSetPedOut (5/7) [71%]<br />
+- CTaskComplexLeaveCar (6/11) [55%]<br />
+- CTaskComplexPartnerShove (4/5) [80%]<br />
+- CTaskSimpleRunNamedAnim (5/7) [71%]<br />
+- CTaskComplexProstituteSolicit (7/11) [64%]<br />
+- CTaskComplexPartner (4/10) [40%]<br />
+- CTaskSimpleCarSetPedInAsDriver (5/6) [83%]<br />
+- CTaskComplexPartnerDeal (5/7) [71%]<br />
 - CTaskComplexArrestPed (4/7) [57%]<br />
-- CScriptsForBrains (3/6) [50%]<br />
-- CPedGroupDefaultTaskAllocatorSitInLeaderCar (1/2) [50%]<br />
-- CPedGroupDefaultTaskAllocatorRandom (1/2) [50%]<br />
-- CTaskAllocatorKillThreatsBasic (5/6) [83%]<br />
-- CPlayerPed (50/51) [98%]<br />
-- CPed (137/145) [94%]<br />
-- RpAnimBlend (42/43) [98%]<br />
-- CScripted2dEffects (4/5) [80%]<br />
-- CScriptResourceManager (1/4) [25%]<br />
-- CRunningScript (24/39) [62%]<br />
-- InteriorGroup_c (2/24) [8%]<br />
-- CShadows (21/31) [68%]<br />
-- CRealTimeShadowManager (5/7) [71%]<br />
+- CCustomBuildingDNPipeline (14/16) [88%]<br />
 - CConversations (10/11) [91%]<br />
-- CCam (14/44) [32%]<br />
+- CPedToPlayerConversations (2/3) [67%]<br />
+- CAEPedAudioEntity (16/20) [80%]<br />
+- CAEAmbienceTrackManager (6/7) [86%]<br />
+- CAERadioTrackManager (38/43) [88%]<br />
+- CBike (22/40) [55%]<br />
+- CBmx (7/10) [70%]<br />
+- CMonsterTruck (5/11) [45%]<br />
+- CPlane (14/23) [61%]<br />
+- CTrain (22/41) [54%]<br />
+- Interior_c (1/52) [2%]<br />
+- InteriorGroup_c (3/24) [12%]<br />
+- CRunningScript (24/39) [62%]<br />
+- CScripted2dEffects (4/5) [80%]<br />
 
 </details>
 
-#### Not-at-all reversed classes (3/701) [0%]
+#### Not-at-all reversed categories (7/797) [0.9%]
 
 <details>
-<summary>See list of classes</summary>- CTaskComplexGangFollower (7)<br />
-- Interior_c (52)<br />
+<summary>See list of categories</summary>
+- CMentalState (2)<br />
+- CTaskComplexGangFollower (7)<br />
+- CTaskSimpleFight (5)<br />
+- CDecisionMakerTypes (8)<br />
+- CConversationForPed (2)<br />
 - FurnitureSubGroup_c (3)<br />
+- CMemoryMgr (7)<br />
 
 </details>

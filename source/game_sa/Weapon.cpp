@@ -47,19 +47,19 @@ void CWeapon::InjectHooks() {
     RH_ScopedInstall(Update, 0x73DB40);
     RH_ScopedInstall(SetUpPelletCol, 0x73C710);
     RH_ScopedInstall(FireAreaEffect, 0x73E800);
-    RH_ScopedInstall(FireInstantHitFromCar, 0x73EC40, { .reversed = false });
+    RH_ScopedInstall(FireInstantHitFromCar, 0x73EC40, { .Reversed = false });
     RH_ScopedInstall(FireFromCar, 0x73FA20);
-    RH_ScopedInstall(FireInstantHit, 0x73FB10, { .reversed = false });
+    RH_ScopedInstall(FireInstantHit, 0x73FB10, { .Reversed = false });
     RH_ScopedInstall(FireProjectile, 0x741360);
     RH_ScopedInstall(DoBulletImpact, 0x73B550);
     RH_ScopedInstall(LaserScopeDot, 0x73A8D0);
     RH_ScopedInstall(FireM16_1stPerson, 0x741C00);
     RH_ScopedInstall(Fire, 0x742300);
-    RH_ScopedGlobalInstall(DoTankDoomAiming, 0x73D1E0, { .reversed = false });
-    RH_ScopedGlobalInstall(DoDriveByAutoAiming, 0x73D720, { .reversed = false });
-    RH_ScopedGlobalInstall(FindNearestTargetEntityWithScreenCoors, 0x73E240, { .reversed = false });
+    RH_ScopedGlobalInstall(DoTankDoomAiming, 0x73D1E0, { .Reversed = false });
+    RH_ScopedGlobalInstall(DoDriveByAutoAiming, 0x73D720, { .Reversed = false });
+    RH_ScopedGlobalInstall(FindNearestTargetEntityWithScreenCoors, 0x73E240, { .Reversed = false });
     RH_ScopedGlobalInstall(EvaluateTargetForHeatSeekingMissile, 0x73E560);
-    RH_ScopedGlobalInstall(CheckForShootingVehicleOccupant, 0x73F480, { .reversed = false });
+    RH_ScopedGlobalInstall(CheckForShootingVehicleOccupant, 0x73F480, { .Reversed = false });
     RH_ScopedGlobalInstall(PickTargetForHeatSeekingMissile, 0x73F910);
     RH_ScopedOverloadedInstall(CanBeUsedFor2Player, "Static", 0x73B240, bool(*)(eWeaponType));
     RH_ScopedOverloadedInstall(CanBeUsedFor2Player, "Method", 0x73DEF0, bool(CWeapon::*)());
@@ -302,9 +302,7 @@ bool CWeapon::FireSniper(CPed* shooter, CEntity* victim, CVector* target) {
     if (vecFrontZ_Y > 0.99699998f)
         CCoronas::MoonSize = (CCoronas::MoonSize + 1) % 8;
 
-    CVector velocity = activeCam.m_vecFront;
-    velocity.Normalise();
-    velocity *= 16.0f;
+    const auto velocity = activeCam.m_vecFront.Normalized() * 16.0f;
 
     CBulletInfo::AddBullet(shooter, m_Type, activeCam.m_vecSource, velocity);
 
@@ -824,7 +822,7 @@ bool CWeapon::TakePhotograph(CEntity* owner, const CVector* point) {
         }
 
         if (!CheckIsLOSBlocked(
-            pedHeadPos + Normalized(camPos - pedHeadPos) * 1.5f, // Point from ped's head towards camera
+            pedHeadPos + (camPos - pedHeadPos).Normalized() * 1.5f, // Point from ped's head towards camera
             &ped
         )) {
             ped.bHasBeenPhotographed = true;
@@ -1441,9 +1439,9 @@ bool CWeapon::FireProjectile(CEntity* firedBy, const CVector& origin, CEntity* t
                         );
                         if (hsMissleTarget == pd->m_LastHSMissileTarget && CTimer::GetTimeInMS() - pd->m_nFireHSMissilePressedTime > 1500) { // 0x74178B
                             const auto ch = &gCrossHair[0];
-                            ch->m_color                 = { 255, 0, 0, 255 };
-                            ch->m_fRotation             = 1.f;
-                            ch->m_nTimeWhenToDeactivate = 0;
+                            ch->m_Color                = { 255, 0, 0, 255 };
+                            ch->m_IsLockedOn           = 1.f;
+                            ch->m_TimeWhenToDeactivate = 0;
                         }
                     }
                 }
@@ -1678,7 +1676,7 @@ bool CWeapon::Fire(CEntity* firedBy, CVector* startPosn, CVector* barrelPosn, CE
     case WEAPONSTATE_FIRING:
         break;
     default:
-        return false;
+               return false;
     }
 
     if (!m_AmmoInClip) {
